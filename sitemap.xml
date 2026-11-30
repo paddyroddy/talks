@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://paddyroddy.github.io/talks/europython-and-euroscipy-2025/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.011Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.017Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/the-python-array-api-standard/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.086Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/quarto-making-talks/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.038Z</lastmod>
-  </url>
-  <url>
     <loc>https://paddyroddy.github.io/talks/linting-prose-with-vale/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.024Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/zizmor-static-analysis-for-gitHub-actions/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.101Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/collaborations-workshop-2026/index.html</loc>
-    <lastmod>2026-11-01T05:32:35.959Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/porting-glass-to-the-python-array-api/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.029Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/renovate-automating-dependency-management/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.042Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/devops-an-introduction/index.html</loc>
-    <lastmod>2026-11-01T05:32:35.968Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/python-packaging/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.037Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/github-safe-settings-policy-as-code/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.017Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/arc-reintroduction/index.html</loc>
-    <lastmod>2026-11-01T05:32:35.838Z</lastmod>
-  </url>
-  <url>
-    <loc>https://paddyroddy.github.io/talks/turbocharging-your-github-organisation/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.100Z</lastmod>
+    <lastmod>2026-11-30T13:01:48.507Z</lastmod>
   </url>
   <url>
     <loc>https://paddyroddy.github.io/talks/testing-and-continuous-integration/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.084Z</lastmod>
+    <lastmod>2026-11-30T13:01:48.558Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/zizmor-static-analysis-for-github-actions/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.592Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/turbocharging-your-github-organisation/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.591Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/github-safe-settings-policy-as-code/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.501Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/devops-an-introduction/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.423Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/collaborations-workshop-2026/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.413Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/europython-and-euroscipy-2025/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.494Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/porting-glass-to-the-python-array-api/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.514Z</lastmod>
   </url>
   <url>
     <loc>https://paddyroddy.github.io/talks/scipy-2024/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.081Z</lastmod>
+    <lastmod>2026-11-30T13:01:48.555Z</lastmod>
   </url>
   <url>
     <loc>https://paddyroddy.github.io/talks/ci-cd-faster-easier-development/index.html</loc>
-    <lastmod>2026-11-01T05:32:35.838Z</lastmod>
+    <lastmod>2026-11-30T13:01:48.241Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/renovate-automating-dependency-management/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.528Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/the-python-array-api-standard/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.562Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/python-packaging/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.521Z</lastmod>
   </url>
   <url>
     <loc>https://paddyroddy.github.io/talks/pyopensci-my-experience/index.html</loc>
-    <lastmod>2026-11-01T05:32:36.035Z</lastmod>
+    <lastmod>2026-11-30T13:01:48.519Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/arc-reintroduction/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.241Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/quarto-making-talks/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.522Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paddyroddy.github.io/talks/index.html</loc>
+    <lastmod>2026-11-30T13:01:48.501Z</lastmod>
   </url>
 </urlset>
