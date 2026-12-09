@@ -293,7 +293,7 @@ Patrick Roddy
 <li class="fragment">Improve the performance of simulations with GPU acceleration.</li>
 <li class="fragment">Implement and adapt parallel processing elements that utilise GPU capabilities.</li>
 <li class="fragment">Optimise GLASS for modern GPU architectures.</li>
-<li class="fragment">Enable differentiable simulations using JAX (in part or in full).</li>
+<li class="fragment">Enable differentiable simulations by using JAX (in part or in full).</li>
 <li class="fragment">Embed GLASS within N-body simulations running on GPU infrastructure for post-processing.</li>
 </ol>
 </section>
@@ -301,7 +301,7 @@ Patrick Roddy
 <h2>How Can This be Achieved</h2>
 <ul>
 <li class="fragment">Adopt the <a href="https://data-apis.org/array-api">Python Array API Standard</a> to write hardware-agnostic code.</li>
-<li class="fragment">Core physics logic maps perfectly to the standard.</li>
+<li class="fragment">Core physics logic maps cleanly to the standard.</li>
 <li class="fragment">The remaining gaps:
 <ul>
 <li class="fragment">Handling RNG seeds consistently across CPU/GPU backends.</li>
@@ -1727,7 +1727,7 @@ Patrick Roddy
 <h2></h2>
 <ul>
 <li class="fragment">Test on CuPy following <a href="https://github.com/cupy/cupy/releases/tag/v14.0.0">v14 release</a>.</li>
-<li class="fragment">Create scripts to benchmark on ARCHER2 using different array backends.</li>
+<li class="fragment">Create scripts to benchmark on ARCHER2 by using different array backends.</li>
 <li class="fragment">Contribute remaining required functions to <a href="https://pypi.org/project/array-api-extra">array-api-extra</a> <i class="fa-brands fa-python" aria-label="python"></i>.</li>
 <li class="fragment">Implement spherical harmonic transforms that are array API compatible.</li>
 <li class="fragment">Tech debt…</li>

@@ -235,13 +235,13 @@ Patrick Roddy
 <section class="slide level2">
 <h2>Software Testing</h2>
 <blockquote>
-<p>Software testing is a crucial activity in the software development life cycle that aims to evaluate and improve the quality of software products. Thorough testing is essential to ensure software systems function correctly, are secure, meet stakeholders’ needs, and ultimately offer value to end users.</p>
+<p>Software testing is a crucial activity in the software development life cycle that aims to evaluate and improve the quality of software products. Thorough testing is essential to ensure software systems function as intended, are secure, meet stakeholders’ needs, and ultimately offer value to end users.</p>
 </blockquote>
 </section>
 <section class="slide level2">
 <h2>Benefits of Testing</h2>
 <ul>
-<li class="fragment">Risk mitigation: identify defects and failures early.</li>
+<li class="fragment">Risk mitigation: identify defects and failures sooner.</li>
 <li class="fragment">Confidence: results reproducible with well planned tests.</li>
 <li class="fragment">Compliance: ensure that software adheres to standards.</li>
 <li class="fragment">Code re-usability: other researchers can confirm that the code works before using it.</li>
@@ -302,10 +302,10 @@ Patrick Roddy
 <h2>Coverage</h2>
 <p>Types of coverage:</p>
 <ul>
-<li class="fragment">Statement: checks if every line of code has run at least once.</li>
+<li class="fragment">Statement: checks if every line of code has run at least one time.</li>
 <li class="fragment">Branch: ensures both the “true” and “false” outcomes have been tested.</li>
 <li class="fragment">Function: measures whether all functions or methods were executed during testing.</li>
-<li class="fragment">Condition: verifies each condition in your code evaluates both to true and false at least once.</li>
+<li class="fragment">Condition: verifies each condition in your code evaluates both to true and false at least one time.</li>
 <li class="fragment">Path: tries to cover every possible route through your application.</li>
 </ul>
 </section>
@@ -330,7 +330,7 @@ Patrick Roddy
 <li class="fragment">Close to the source of the application.</li>
 <li class="fragment">Tests individual methods/functions.</li>
 <li class="fragment">Cheap to automate.</li>
-<li class="fragment">Run quickly.</li>
+<li class="fragment">Run fast.</li>
 </ul>
 </section>
 <section class="slide level2" data-menu-title="Unit Tests (ii)">
@@ -374,7 +374,7 @@ Patrick Roddy
 <li class="fragment">Verifies that different part of the application work well together.</li>
 <li class="fragment">e.g.&nbsp;test interaction with database/make sure microservices work together.</li>
 <li class="fragment">More expensive to run.</li>
-<li class="fragment">Many parts of the application need to be up and running.</li>
+<li class="fragment">Multiple parts of the application need to be up and running.</li>
 </ul>
 </section>
 <section class="slide level2" data-menu-title="Integration Tests (ii)">
@@ -423,8 +423,8 @@ Patrick Roddy
 <h2>Functional Tests</h2>
 <ul>
 <li class="fragment">Focus on business requirements of application.</li>
-<li class="fragment">Only verify the output of an action.</li>
-<li class="fragment">In comparison to an integration test it would be a specific value from the database rather than just the connection.</li>
+<li class="fragment">Verify the output of an action.</li>
+<li class="fragment">In comparison to an integration test it would be a specific value from the database rather than the connection.</li>
 </ul>
 </section>
 <section class="slide level2" data-menu-title="Functional Tests (ii)">
@@ -477,7 +477,7 @@ Patrick Roddy
 <li class="fragment">Can be as simple as loading a web page.</li>
 <li class="fragment">Expensive to perform.</li>
 <li class="fragment">Hard to support when automated.</li>
-<li class="fragment">Only need a few.</li>
+<li class="fragment">A few are enough.</li>
 </ul>
 </section>
 <section class="slide level2" data-menu-title="End-to-End Tests (ii)">
@@ -857,7 +857,7 @@ Patrick Roddy
 <section class="slide level2" data-menu-title="Mocking (i)">
 <h2>Mocking</h2>
 <blockquote>
-<p>Fowler describes mocks as pre-programmed objects with expectations which form a specification of the calls they are expected to receive. In other words, mocks are a replacement object for the dependency that has certain expectations that are placed on it; those expectations might be things such as validating a sub-method has been called a certain number of times or that arguments are passed down in a certain way.</p>
+<p>Fowler describes mocks as pre-programmed objects with expectations that form a specification of the calls they are expected to receive. In other words, mocks are a replacement object for the dependency that has certain expectations that are placed on it. Those expectations might be checks such as validating a sub-method has been called a certain number of times or that arguments are passed down in a certain way.</p>
 </blockquote>
 </section>
 <section class="slide level2" data-menu-title="Mocking (ii)">
@@ -875,7 +875,7 @@ Patrick Roddy
 <span id="cb20-11"><a aria-label="11"></a>    <span class="co"># Verify the email client was called correctly</span></span>
 <span id="cb20-12"><a aria-label="12"></a>    mock_email_client.send.assert_called_once_with(</span>
 <span id="cb20-13"><a aria-label="13"></a>        to<span class="op">=</span><span class="st">"user@example.com"</span>,</span>
-<span id="cb20-14"><a aria-label="14"></a>        subject<span class="op">=</span><span class="st">"Welcome!"</span>,</span>
+<span id="cb20-14"><a aria-label="14"></a>        subject<span class="op">=</span><span class="st">"Welcome"</span>,</span>
 <span id="cb20-15"><a aria-label="15"></a>        body<span class="op">=</span><span class="st">"Hello John, welcome to our service!"</span>,</span>
 <span id="cb20-16"><a aria-label="16"></a>    )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
@@ -908,7 +908,7 @@ Patrick Roddy
 <section class="slide level2" data-menu-title="Mutation Testing (i)">
 <h2>Mutation Testing</h2>
 <blockquote>
-<p>Mutation testing is a way to be reasonably certain your code actually tests the full behaviour of your code. Not just touches all lines such as a coverage report will tell you, but actually tests all behaviour, and all weird edge cases. It does this by changing the code in one place at a time, as subtly as possible, and running the test suite. If the test suite <em>succeeds</em> it counts as a failure, because it could change the code and your tests are blissfully unaware that anything is amiss.</p>
+<p>Mutation testing is a way to be reasonably certain your code actually tests the full behaviour of your code. Not merely touches all lines such as a coverage report will tell you, but actually tests all behaviour, and all weird edge cases. It does this by changing the code in one place at a time, as subtly as possible, and running the test suite. If the test suite <em>succeeds</em> it counts as a failure, because it could change the code and your tests are blissfully unaware that anything is amiss.</p>
 </blockquote>
 </section>
 <section class="slide level2" data-menu-title="Mutation Testing (ii)">
@@ -976,8 +976,8 @@ Patrick Roddy
 <ul>
 <li class="fragment">Always test your code.</li>
 <li class="fragment">Unit tests are easy to implement and cheap to run.</li>
-<li class="fragment">All examples in Python but can be easily ported.</li>
-<li class="fragment">Can experiment with TDD, maybe this is difficult in research software - discuss?</li>
+<li class="fragment">All examples in Python but can be ported.</li>
+<li class="fragment">Can experiment with TDD, perhaps this is difficult in research software - discuss?</li>
 <li class="fragment">GitHub Actions free for open source software.</li>
 <li class="fragment">Testing ever more important in an AI slop world.</li>
 </ul>

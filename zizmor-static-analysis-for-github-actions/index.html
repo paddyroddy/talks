@@ -268,10 +268,10 @@ Patrick Roddy
 <section class="slide level2">
 <h2>The Problem</h2>
 <div class="fragment fade-in-then-semi-out">
-<p>A GitHub Actions workflow is a security-sensitive executable program, not just configuration. A compromised step can have access to secrets, repository contents and a write-capable <code>GITHUB_TOKEN</code>.</p>
+<p>A GitHub Actions workflow is a security-sensitive executable program, not mere configuration. A compromised step can have access to secrets, repository contents and a write-capable <code>GITHUB_TOKEN</code>.</p>
 </div>
 <div class="fragment">
-<p>Teams carefully review hundreds of lines of Python, then approve a twenty-line workflow without much thought.</p>
+<p>Teams scrutinise hundreds of lines of Python, then approve a twenty-line workflow without much thought.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -296,13 +296,13 @@ Patrick Roddy
 <li class="fragment">What <span style="color:green;">code</span> are we running?</li>
 <li class="fragment">Who controls its <span style="color:green;">inputs</span>?</li>
 <li class="fragment">What <span style="color:green;">authority</span> does it have?</li>
-<li class="fragment">What <span style="color:green;">state</span> can it read, modify or publish?</li>
+<li class="fragment">What <span style="color:green;">state</span> can it read, modify, or publish?</li>
 </ol>
 </section>
 <section class="slide level2" data-footer="false">
 <h2>Zizmor</h2>
 <div class="fragment fade-in-then-semi-out">
-<p><a href="https://github.com/zizmorcore/zizmor">zizmor</a> <i class="fa-brands fa-github" aria-label="github"></i> statically analyses the workflow definition to find dangerous relationships between these things, without needing to run the workflow.</p>
+<p><a href="https://github.com/zizmorcore/zizmor">zizmor</a> <i class="fa-brands fa-github" aria-label="github"></i> statically analyses the workflow definition to find dangerous relationships between these elements, without needing to run the workflow.</p>
 </div>
 <div class="fragment fade-in-then-semi-out">
 <p>It analyses GitHub Actions workflows and action definitions, reporting issues such as template injection, persisted credentials, excessive permissions and unsafe Git references.</p>
@@ -338,7 +338,7 @@ Patrick Roddy
 <h2>Mutable References</h2>
 <div class="fragment">
 <ul>
-<li class="fragment"><code>v7</code> and <code>v7.0.1</code> currently resolve to the same commit.</li>
+<li class="fragment"><code>v7</code> and <code>v7.0.1</code> now resolve to the same commit.</li>
 <li class="fragment"><code>v7</code> is a moving compatibility tag.</li>
 <li class="fragment">A release-specific tag could be protected by an immutable release.</li>
 <li class="fragment">A full SHA identifies the exact Git object without relying on the publisher’s tag policy.</li>
@@ -365,7 +365,7 @@ Patrick Roddy
 <p>An <a href="https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases">immutable GitHub release</a> protects its associated tag from being moved or deleted and prevents release assets from being modified. It also creates a release attestation covering the tag, commit SHA and assets.</p>
 </div>
 <div class="fragment fade-in-then-semi-out">
-<p>Immutable releases protect what the publisher releases; SHA pinning records exactly what the consumer has reviewed and chosen to run.</p>
+<p>Immutable releases protect what the publisher releases; SHA pinning records precisely what the consumer has reviewed and chosen to run.</p>
 </div>
 </section>
 <section class="slide level2" data-menu-title="Immutable Releases (ii)">
@@ -431,7 +431,7 @@ Patrick Roddy
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7" data-code-fold="false"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb7-1"><a aria-label="1"></a><span class="fu">permissions</span><span class="kw">:</span><span class="at"> write-all</span><span class="co">  # Introduces a broadly privileged GITHUB_TOKEN</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="fragment">
-<p>Deny permissions by default at workflow level, then grant each job only what it needs.</p>
+<p>Deny permissions by default at workflow level, then grant each job solely what it needs.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb8-1"><a aria-label="1"></a><span class="fu">permissions</span><span class="kw">:</span><span class="at"> </span><span class="kw">{}</span><span class="co">  # Disables default permissions</span></span>
 <span id="cb8-2"><a aria-label="2"></a></span>
 <span id="cb8-3"><a aria-label="3"></a><span class="fu">jobs</span><span class="kw">:</span></span>
@@ -464,7 +464,7 @@ Patrick Roddy
 <section class="slide level2">
 <h2>Template Injection</h2>
 <div class="fragment fade-in-then-semi-out">
-<p>The expression is expanded while GitHub is constructing the temporary script. It is not equivalent to safely passing an ordinary string argument.</p>
+<p>The expression is expanded while GitHub is constructing the temporary script. It is not equivalent to passing an ordinary string argument.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb9-1"><a aria-label="1"></a><span class="fu">run</span><span class="kw">:</span><span class="at"> echo "${{ github.event.pull_request.title }}"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="fragment">
@@ -499,8 +499,8 @@ Patrick Roddy
 <span id="cb11-2"><a aria-label="2"></a><span class="at">  </span><span class="fu">pull_request_target</span><span class="kw">:</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Triggers determine much more than when the workflow runs, including:</p>
 <ul>
-<li class="fragment">which repository context is used;</li>
-<li class="fragment">which workflow definition is loaded;</li>
+<li class="fragment">what repository context is used;</li>
+<li class="fragment">what workflow definition is loaded;</li>
 <li class="fragment">what token permissions are available;</li>
 <li class="fragment">whether the triggering party can influence inputs or checked-out code.</li>
 </ul>
@@ -525,7 +525,7 @@ Patrick Roddy
 <section class="slide level2">
 <h2>Credentials Survive</h2>
 <div class="fragment fade-in-then-semi-out">
-<p>Rather than simply doing this.</p>
+<p>Rather than doing this.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb12-1"><a aria-hidden="true" tabindex="-1"></a><span class="kw">-</span><span class="at"> </span><span class="fu">uses</span><span class="kw">:</span><span class="at"> actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1</span><span class="co"> # v7.0.1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="fragment">
@@ -737,7 +737,7 @@ Patrick Roddy
 <h2>Resources and Thanks</h2>
 <ul>
 <li class="fragment">Thanks to <a href="https://github.com/dpshelio">David</a> for telling me about <code>zizmor</code>.</li>
-<li class="fragment">Thanks to <a href="https://github.com/UCL-MIRSG">MIRSG</a> for letting me try it across many repos, used in our <a href="https://github.com/UCL-MIRSG/.github/blob/ee53b1a497918d8f7c5cc4051c71b3e27ce15b7f/prek/mirsg-hooks.yaml#L152-L157">centralised <code>prek</code> hooks</a>.</li>
+<li class="fragment">Thanks to <a href="https://github.com/UCL-MIRSG">MIRSG</a> for letting me try it across multiple repos, used in our <a href="https://github.com/UCL-MIRSG/.github/blob/ee53b1a497918d8f7c5cc4051c71b3e27ce15b7f/prek/mirsg-hooks.yaml#L152-L157">centralised <code>prek</code> hooks</a>.</li>
 <li class="fragment">Astral have a good <a href="https://astral.sh/blog/open-source-security-at-astral">blog on open source security</a> written by <code>zizmor</code>’s author <a href="https://github.com/woodruffw">William Woodruff</a>.</li>
 <li class="fragment"><code>zizmor</code> can be installed from Homebrew, PyPI, crates.io, Docker, …</li>
 <li class="fragment"><a href="https://docs.zizmor.sh/audits" class="uri">https://docs.zizmor.sh/audits</a> is a great resource to understand what each rule looks for, what the problem is, and how to fix it.</li>

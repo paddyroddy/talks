@@ -272,7 +272,7 @@ Patrick Roddy
 <div class="quarto-layout-panel" data-layout="[40,60]">
 <div class="quarto-layout-row">
 <div id="first-column" class="quarto-layout-cell" style="flex-basis: 40.0%;justify-content: flex-start;">
-<p>Vale focuses on ensuring consistency across many authors (according to customisable guidelines) rather than the general “correctness” of a single author’s work.</p>
+<p>Vale focuses on ensuring consistency across multiple authors (according to customisable guidelines) rather than the general “correctness” of a single author’s work.</p>
 </div>
 <div class="quarto-layout-cell" style="flex-basis: 60.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
@@ -290,7 +290,7 @@ Patrick Roddy
 <div class="quarto-layout-panel" data-layout="[40,60]">
 <div class="quarto-layout-row">
 <div id="first-column" class="quarto-layout-cell" style="flex-basis: 40.0%;justify-content: flex-start;">
-<p>One of Vale’s most important features is its ability to support external styles through its extension system, which only requires some familiarity with the YAML file format (and, optionally, regular expressions).</p>
+<p>One of Vale’s most important features is its ability to support external styles through its extension system, which solely requires some familiarity with the YAML file format (and, optionally, regular expressions).</p>
 </div>
 <div class="quarto-layout-cell" style="flex-basis: 60.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
@@ -332,7 +332,7 @@ Patrick Roddy
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
 <div id="first-column" class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<p>This level of understanding gives you fine-grained control over the linting process. This includes the ability to limit rules to certain sections (e.g.&nbsp;only headings) or ignore sections entirely (block and inline code are ignored by default).</p>
+<p>This level of understanding gives you fine-grained control over the linting process. This includes the ability to limit rules to certain sections (e.g. solely headings) or ignore sections entirely (block and inline code are ignored by default).</p>
 </div>
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
@@ -347,7 +347,7 @@ Patrick Roddy
 </section>
 <section class="slide level2" data-menu-title="Tech Stack? (i)">
 <h2>Tech Stack</h2>
-<p>Vale is a 100% open source, MIT-licensed project that consists of many parts:</p>
+<p>Vale is a 100% open source, MIT-licensed project that consists of numerous parts:</p>
 <table class="caption-top">
 <colgroup>
 <col style="width: 7%">
@@ -542,14 +542,17 @@ Patrick Roddy
 <span id="cb3-29"><a aria-label="29"></a><span class="dt">RedHat.Spelling </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
 <span id="cb3-30"><a aria-label="30"></a><span class="dt">RedHat.TermsErrors </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
 <span id="cb3-31"><a aria-label="31"></a><span class="dt">Vale.Spelling </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
-<span id="cb3-32"><a aria-label="32"></a><span class="dt">write-good.E-Prime </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
-<span id="cb3-33"><a aria-label="33"></a><span class="dt">write-good.Passive </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
-<span id="cb3-34"><a aria-label="34"></a><span class="dt">write-good.TooWordy </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
-<span id="cb3-35"><a aria-label="35"></a><span class="dt">write-good.Weasel </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
-<span id="cb3-36"><a aria-label="36"></a></span>
-<span id="cb3-37"><a aria-label="37"></a><span class="co"># `vale sync` in CI means the packages are then linted, so turn them off</span></span>
-<span id="cb3-38"><a aria-label="38"></a><span class="kw">[.github/styles/**]</span></span>
-<span id="cb3-39"><a aria-label="39"></a><span class="dt">BasedOnStyles </span><span class="ot">=</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-32"><a aria-label="32"></a><span class="dt">proselint.CurlyQuotes </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
+<span id="cb3-33"><a aria-label="33"></a><span class="dt">proselint.Spelling </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
+<span id="cb3-34"><a aria-label="34"></a><span class="dt">write-good.E-Prime </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
+<span id="cb3-35"><a aria-label="35"></a><span class="dt">write-good.Illusions </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
+<span id="cb3-36"><a aria-label="36"></a><span class="dt">write-good.Passive </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
+<span id="cb3-37"><a aria-label="37"></a><span class="dt">write-good.TooWordy </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
+<span id="cb3-38"><a aria-label="38"></a><span class="dt">write-good.Weasel </span><span class="ot">=</span><span class="st"> </span><span class="kw">NO</span></span>
+<span id="cb3-39"><a aria-label="39"></a></span>
+<span id="cb3-40"><a aria-label="40"></a><span class="co"># `vale sync` in CI means the packages are then linted, so turn them off</span></span>
+<span id="cb3-41"><a aria-label="41"></a><span class="kw">[.github/styles/**]</span></span>
+<span id="cb3-42"><a aria-label="42"></a><span class="dt">BasedOnStyles </span><span class="ot">=</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section class="slide level2" data-menu-title="This Repository (ii)">
 <h2>This Repository</h2>
@@ -582,7 +585,7 @@ Patrick Roddy
 <ul>
 <li class="fragment"><code>Microsoft</code>: An implementation of the Microsoft Writing Style Guide.</li>
 <li class="fragment"><code>proselint</code>: An implementation of the guidelines enforced by the proselint linter.</li>
-<li class="fragment"><code>Readability</code>: An implementations of many popular “readability” metrics.</li>
+<li class="fragment"><code>Readability</code>: An implementations of several popular “readability” metrics.</li>
 <li class="fragment"><code>write-good</code>: An implementation of the guidelines enforced by the write-good linter.</li>
 </ul>
 </section>
@@ -706,10 +709,10 @@ Patrick Roddy
 <h2></h2>
 <ul>
 <li class="fragment">Vale is a tool used during my PhD to enforce consistent writing styles.</li>
-<li class="fragment">Had used it for LaTeX (which has fewer built in tools), but in reality it is designed for Markdown and so on.</li>
+<li class="fragment">Had used it for LaTeX (with fewer built-in tools), but in reality it is designed for Markdown and so on.</li>
 <li class="fragment">Brings code-like linting to prose.</li>
 <li class="fragment">Extensive set of community written rules (some taken from big company style guides).</li>
-<li class="fragment">Can easily write your own rules through regex or a mapping.</li>
+<li class="fragment">Can write your own rules through regex or a mapping.</li>
 <li class="fragment">Can turn off rules (<code>Vale.Spelling = NO</code>) in <code>.vale.ini</code> or inline.</li>
 </ul>
 </section></section>

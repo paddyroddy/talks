@@ -232,7 +232,7 @@ Patrick Roddy
 <li class="fragment">Downstream libraries that work with arrays.</li>
 </ul></li>
 <li class="fragment">Anyone with an interest in benchmarking.</li>
-<li class="fragment">Cosmologists, maybe…</li>
+<li class="fragment">Cosmologists, perhaps…</li>
 </ul>
 </section>
 <section>
@@ -302,7 +302,7 @@ Patrick Roddy
 <li class="fragment">Improve the performance of simulations with GPU acceleration.</li>
 <li class="fragment">Implement and adapt parallel processing elements that utilise GPU capabilities.</li>
 <li class="fragment">Optimise GLASS for modern GPU architectures.</li>
-<li class="fragment">Enable differentiable simulations using JAX (in part or in full).</li>
+<li class="fragment">Enable differentiable simulations by using JAX (in part or in full).</li>
 <li class="fragment">Embed GLASS within N-body simulations running on GPU infrastructure for post-processing.</li>
 </ol>
 </section></section>
@@ -348,7 +348,7 @@ Patrick Roddy
 </div>
 </div>
 <div class="fragment">
-<p>Alternatively the helper function <code>array_api_compat.array_namespace(x)</code> can be used to compute the <code>xp</code>.</p>
+<p>Instead, the helper function <code>array_api_compat.array_namespace(x)</code> can be used to compute the <code>xp</code>.</p>
 </div>
 </section>
 <section class="slide level2" data-footer="false">
@@ -486,7 +486,7 @@ Patrick Roddy
 <h2>Other</h2>
 <ul>
 <li class="fragment"><p>No support for random number generation <i class="fa-brands fa-github" aria-label="github"></i> <a href="https://github.com/data-apis/array-api/discussions/874">data-apis/array-api#874</a>.</p></li>
-<li class="fragment"><p>Typing is currently performed using unions of array typing awaiting <i class="fa-brands fa-github" aria-label="github"></i> <a href="https://github.com/data-apis/array-api-typing">data-apis/array-api-typing</a>.</p>
+<li class="fragment"><p>Typing is now performed using unions of array typing awaiting <i class="fa-brands fa-github" aria-label="github"></i> <a href="https://github.com/data-apis/array-api-typing">data-apis/array-api-typing</a>.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a aria-label="1"></a><span class="im">from</span> typing <span class="im">import</span> TypeAlias</span>
 <span id="cb9-2"><a aria-label="2"></a><span class="im">import</span> jaxtyping</span>
 <span id="cb9-3"><a aria-label="3"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -508,7 +508,7 @@ Patrick Roddy
 <ul>
 <li class="fragment">The Python Array API allows library maintainers to support multiple array backends.</li>
 <li class="fragment">Recommended to consult the standard and use <code>xp</code>/<code>.__array_namespace__()</code> for new code.</li>
-<li class="fragment">The framework is still new so only a few libraries have full support: <code>NumPy</code>, <code>JAX</code>, <code>CuPy</code>.</li>
+<li class="fragment">The framework is still new so few libraries have full support: NumPy, JAX, CuPy.</li>
 <li class="fragment">Not all aspects of array backends are supported, e.g.&nbsp;random number generation, typing, …</li>
 <li class="fragment">The standard comes with several packages to aid support: <code>array-api-compat</code>, <code>array-api-extra</code>, <code>array-api-strict</code>, <code>array-api-tests</code>, <code>array-api-typing</code>.</li>
 </ul>
