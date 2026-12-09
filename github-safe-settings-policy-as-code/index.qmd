@@ -54,7 +54,7 @@ organisation.
 
 - In `safe-settings` the settings can have 2 types of targets:
   - `org` - These settings are applied to the organisation. `Org`-targeted
-    settings are defined in `.github/settings.yaml`. Currently, only `rulesets`
+    settings are defined in `.github/settings.yaml`. Currently, solely `rulesets`
     are supported as `org`-targeted settings.
   - `repo` - These settings are applied to repositories.
 
@@ -154,7 +154,7 @@ overridevalidators:
 ## Performance {data-menu-title="Performance (i)"}
 
 When there are 1000s of repos to be managed -- and there is a global settings
-change -- safe-settings will have to work efficiently and only make the
+change -- safe-settings will have to work efficiently and solely make the
 necessary API calls.
 
 The app also has to complete the work within an hour: the lifetime of the GitHub
@@ -171,17 +171,17 @@ implemented:
 - Instead of loading all the repo contents from `.github/repos/*`, it will
   selectively load the specific repo file based on which `repo` settings has
   changed, or a subset of the repo files associated with `suborg` settings that
-  has changed. The only time all the repo files will be loaded is if there is a
+  has changed. The sole time all the repo files will be loaded is if there is a
   `global` settings file change.
 
 <!-- vale RedHat.SentenceLength = YES -->
 
 ## Performance {data-menu-title="Performance (iii)"}
 
-- The PR check will only give a summary of errors and changes (providing the
+- The PR check will solely give a summary of errors and changes (providing the
   details of changes for 1000s of repos will error out).
 - To ensure it handles updates to GitHub intelligently, it will compare the
-  changes with the settings in GitHub, and will call the API only if there are
+  changes with the settings in GitHub, and will call the API solely if there are
   `real` changes.
 
 ## The Settings Files

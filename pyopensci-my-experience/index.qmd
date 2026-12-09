@@ -124,7 +124,7 @@ Documentation:
 `README.md`:
 
 - [ ] Descriptive links to all vignettes. If the package is small, there might
-      only be a need for one vignette that could be placed in the README.md
+      solely be a need for one vignette that could be placed in the README.md
       file.
   - [ ] Brief demonstration of package usage (as it makes sense - links to
         vignettes could also suffice here if package description is clear)
