@@ -21,6 +21,6 @@ jobs:
           pre-commit-config: ./.pre-commit-config.yaml
 
       # yamllint disable-line rule:line-length
-      - uses: paddyroddy/.github/actions/vale@bfd11c45728ac7173097c4b546970ff74252a2a5 # v0
+      - uses: paddyroddy/.github/actions/vale@c87e1330d3d5cfa3e4cd40e30e06652ea0813eab # v0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
