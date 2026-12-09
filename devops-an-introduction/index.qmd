@@ -205,9 +205,9 @@ title: "DevOps: An Introduction"
 
 [Atlassian](https://www.atlassian.com/devops):
 
-> Quickly identify and resolve issues that impact product uptime, speed, and
-> functionality. Automatically inform your team of changes, high-risk actions,
-> or failures, so you can keep services on.
+> Identify and resolve issues that impact product uptime, speed, and
+> functionality without delay. Automatically inform your team of changes,
+> high-risk actions, or failures, so you can keep services on.
 
 :::
 

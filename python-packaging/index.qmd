@@ -368,7 +368,7 @@ dynamic = [
 
   ```{.toml}
   [project]
-  description = "Lovely Spam! Wonderful Spam!"
+  description = "A sample Python project"
   ```
 
 ## Project Metadata {data-menu-title="Project Metadata (ii)"}
@@ -462,7 +462,7 @@ dependencies = [
     "gidgethub[httpx]>4.0.0",
     "httpx",
 ]
-description = "Lovely Spam! Wonderful Spam!"
+description = "A sample Python project"
 gui-scripts = {spam-gui = "spam:main_gui"}
 keywords = [
     "Lobster Thermidor",

@@ -17,7 +17,7 @@ title: Testing and Continuous Integration
 
 > Software testing is a crucial activity in the software development life cycle
 > that aims to evaluate and improve the quality of software products. Thorough
-> testing is essential to ensure software systems function correctly, are
+> testing is essential to ensure software systems function as intended, are
 > secure, meet stakeholders' needs, and ultimately offer value to end users.
 
 ## Benefits of Testing
@@ -644,7 +644,7 @@ jobs:
 > Fowler describes mocks as pre-programmed objects with expectations that form a
 > specification of the calls they are expected to receive. In other words, mocks
 > are a replacement object for the dependency that has certain expectations that
-> are placed on it; those expectations might be things such as validating a
+> are placed on it. Those expectations might be checks such as validating a
 > sub-method has been called a certain number of times or that arguments are
 > passed down in a certain way.
 
@@ -664,7 +664,7 @@ def test_send_welcome_email():
     # Verify the email client was called correctly
     mock_email_client.send.assert_called_once_with(
         to="user@example.com",
-        subject="Welcome!",
+        subject="Welcome",
         body="Hello John, welcome to our service!",
     )
 ```
@@ -700,12 +700,12 @@ def test_email_service_retries_on_failure():
 ## Mutation Testing {data-menu-title="Mutation Testing (i)"}
 
 > Mutation testing is a way to be reasonably certain your code actually tests
-> the full behaviour of your code. Not just touches all lines such as a coverage
-> report will tell you, but actually tests all behaviour, and all weird edge
-> cases. It does this by changing the code in one place at a time, as subtly as
-> possible, and running the test suite. If the test suite _succeeds_ it counts
-> as a failure, because it could change the code and your tests are blissfully
-> unaware that anything is amiss.
+> the full behaviour of your code. Not merely touches all lines such as a
+> coverage report will tell you, but actually tests all behaviour, and all weird
+> edge cases. It does this by changing the code in one place at a time, as
+> subtly as possible, and running the test suite. If the test suite _succeeds_
+> it counts as a failure, because it could change the code and your tests are
+> blissfully unaware that anything is amiss.
 
 ## Mutation Testing {data-menu-title="Mutation Testing (ii)"}
 

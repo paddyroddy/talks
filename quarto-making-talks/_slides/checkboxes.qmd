@@ -4,5 +4,5 @@ Documentation:
       and its target audience in README.
 - [ ] **Installation instructions:** for the development version of the package
       and any non-standard dependencies in README.
-- [ ] **Vignette(s)** demonstrating major functionality that runs successfully
+- [ ] **Vignette(s)** demonstrating major functionality that runs without errors
       locally.

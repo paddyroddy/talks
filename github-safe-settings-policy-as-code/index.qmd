@@ -54,8 +54,8 @@ organisation.
 
 - In `safe-settings` the settings can have 2 types of targets:
   - `org` - These settings are applied to the organisation. `Org`-targeted
-    settings are defined in `.github/settings.yaml`. Currently, solely
-    `rulesets` are supported as `org`-targeted settings.
+    settings are defined in `.github/settings.yaml`. For now, solely `rulesets`
+    are supported as `org`-targeted settings.
   - `repo` - These settings are applied to repositories.
 
 ## {data-menu-title="Overview (iii)"}
@@ -514,13 +514,13 @@ for my earlier talk on Renovate.
 
 ### Repository
 
-| Read-only | Read and write    |               |
-| --------- | ----------------- | ------------- |
-| Actions   | Administration    | Environments  |
-| Metadata  | Checks            | Issues        |
-|           | Commit statuses   | Pull requests |
-|           | Contents          | Variables     |
-|           | Custom properties |               |
+| Read     | Read and write    |               |
+| -------- | ----------------- | ------------- |
+| Actions  | Administration    | Environments  |
+| Metadata | Checks            | Issues        |
+|          | Commit statuses   | Pull requests |
+|          | Contents          | Variables     |
+|          | Custom properties |               |
 
 ## Permissions {data-menu-title="Permissions (i)"}
 

@@ -218,7 +218,7 @@ Metahooks
 
 > Your usecase tends not to work in practice. In several ways, pre-commit was
 > designed as a reaction to centralised managed hooks. That said, there are some
-> features that enable this to work currently.
+> features that enable this to work today.
 >
 > …
 >

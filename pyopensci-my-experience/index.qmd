@@ -34,12 +34,12 @@ title: "pyOpenSci: My Experience"
 
 > Perhaps, and in a perfect world we'd rather papers about software were not
 > necessary but we recognise that for most researchers, papers and not software
-> are the currency of academic research and that citations are required for a
-> good career.
+> are the currency of academic research. Citations are required for a good
+> career.
 
-> We built this journal because we believe that after you have done the hard
-> work of writing great software, it should not take weeks and months to write a
-> paper about your work.
+> We built this journal because we believe after you have done the hard work of
+> writing great software, it should not take weeks and months to write a paper
+> about your work.
 
 ## You Said Developer Friendly, What Do You Mean
 
