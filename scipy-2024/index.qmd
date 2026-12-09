@@ -19,8 +19,6 @@ title: SciPy 2024
 
 ::: {#first-column}
 
-<!-- vale write-good.Adverbs = NO -->
-
 Reasons you might have heard of it:
 
 - Tacoma Narrows Bridge Collapse
@@ -29,8 +27,6 @@ Reasons you might have heard of it:
 - Sea-Tac Airport
 - Mount Rainier
 - Dale Chihuly
-
-<!-- vale write-good.Adverbs = YES -->
 
 :::
 

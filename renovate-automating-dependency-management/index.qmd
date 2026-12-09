@@ -37,7 +37,6 @@ title: "Renovate: Automating Dependency Management"
 
 {{< include /quarto-making-talks/_slides/lists.qmd >}}
 
-<!-- vale write-good.Adverbs = NO -->
 <!-- vale RedHat.TermsSuggestions = NO -->
 
 ## Why Use Renovate? {data-menu-title="Why Use Renovate? (ii)"}
@@ -58,7 +57,6 @@ title: "Renovate: Automating Dependency Management"
 - Open source (installable via npm/Yarn or Docker Hub) so can be self-hosted or
   used via the Mend Renovate App
 
-<!-- vale write-good.Adverbs = YES -->
 <!-- vale RedHat.TermsSuggestions = YES -->
 
 ## Open Source Projects

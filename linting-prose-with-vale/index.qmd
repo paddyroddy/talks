@@ -42,8 +42,6 @@ Vale focuses (primarily) on the style of writing rather than its grammatical
 correctness: making it fundamentally different from, for example,
 [Grammarly](https://www.grammarly.com).
 
-<!-- vale write-good.Adverbs = NO -->
-
 ## What is Vale? {data-menu-title="What is Vale? (ii)"}
 
 ::: {layout="[40,60]"}
@@ -76,8 +74,6 @@ file format (and, optionally, regular expressions).
 
 :::
 
-<!-- vale write-good.Adverbs = YES -->
-
 ## Example Rule
 
 ```{.yaml code-line-numbers="1-4|5-6|7-9|10-21"}
@@ -104,8 +100,6 @@ swap:
   nodebalancer: NodeBalancer
 ```
 
-<!-- vale write-good.Adverbs = NO -->
-
 ## Contextual Support
 
 ::: {layout-ncol=2}
@@ -131,8 +125,6 @@ Vale is a 100% open source, MIT-licensed project that consists of many parts:
 | ------- | :--- | --------------------------------------------------------------------------------------: |
 | vale    | Go   |                         The main repository containing the Vale command-line interface. |
 | vale-ls | Rust | An implementation of the Language Server Protocol (LSP) for the Vale command-line tool. |
-
-<!-- vale write-good.Adverbs = YES -->
 
 ## Tech Stack {data-menu-title="Tech Stack? (ii)"}
 
@@ -222,8 +214,6 @@ The following packages can be retrieved with `vale sync`:
 - `Google`: An implementation of the Google Developer Documentation Style Guide.
 - `Joblint`: An implementation of the guidelines enforced by the Joblint linter.
 
-<!-- vale write-good.Adverbs = NO -->
-
 ## Built-In Packages {data-menu-title="Built-In Packages (ii)"}
 
 - `Microsoft`: An implementation of the Microsoft Writing Style Guide.
@@ -232,8 +222,6 @@ The following packages can be retrieved with `vale sync`:
 - `Readability`: An implementations of many popular "readability" metrics.
 - `write-good`: An implementation of the guidelines enforced by the write-good
   linter.
-
-<!-- vale write-good.Adverbs = YES -->
 
 ## Custom Rules {footer=false}
 

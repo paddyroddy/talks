@@ -119,7 +119,6 @@ Documentation:
 - [ ] Any additional setup required to use the package (authentication tokens
       and so on)
 
-<!-- vale write-good.Adverbs = NO -->
 <!-- vale RedHat.TermsSuggestions = NO -->
 
 ## Review Process {data-menu-title="Review Process (v)"}
@@ -133,7 +132,6 @@ Documentation:
         vignettes could also suffice here if package description is clear)
 - [ ] Link to your documentation website.
 
-<!-- vale write-good.Adverbs = YES -->
 <!-- vale RedHat.TermsSuggestions = YES -->
 
 ## Review Process {data-menu-title="Review Process (vi)"}

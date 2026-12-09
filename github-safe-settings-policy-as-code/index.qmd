@@ -50,8 +50,6 @@ organisation.
   app runs in a `dry-run` mode to evaluate and validate the changes. Checks pass
   or fail based on the `dry-run` results.
 
-<!-- vale write-good.Adverbs = NO -->
-
 ## {data-menu-title="Overview (ii)"}
 
 - In `safe-settings` the settings can have 2 types of targets:
@@ -59,8 +57,6 @@ organisation.
     settings are defined in `.github/settings.yaml`. Currently, only `rulesets`
     are supported as `org`-targeted settings.
   - `repo` - These settings are applied to repositories.
-
-<!-- vale write-good.Adverbs = YES -->
 
 ## {data-menu-title="Overview (iii)"}
 
@@ -155,7 +151,6 @@ overridevalidators:
       return true
 ```
 
-<!-- vale write-good.Adverbs = NO -->
 <!-- vale RedHat.SentenceLength = NO -->
 
 ## Performance {data-menu-title="Performance (i)"}
@@ -187,7 +182,6 @@ implemented:
   changes with the settings in GitHub, and will call the API only if there are
   `real` changes.
 
-<!-- vale write-good.Adverbs = YES -->
 <!-- vale RedHat.SentenceLength = YES -->
 
 ## The Settings Files
@@ -516,8 +510,6 @@ for my earlier talk on Renovate.
 - Disable webhook (assuming using GHA workflow).
 - Give the following permissions:
 
-<!-- vale write-good.Adverbs = NO -->
-
 ## Permissions {data-menu-title="Permissions (i)"}
 
 ### Repository
@@ -529,8 +521,6 @@ for my earlier talk on Renovate.
 |           | Commit statuses   | Pull requests |
 |           | Contents          | Variables     |
 |           | Custom properties |               |
-
-<!-- vale write-good.Adverbs = YES -->
 
 ## Permissions {data-menu-title="Permissions (i)"}
 
