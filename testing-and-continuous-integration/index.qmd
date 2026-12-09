@@ -641,7 +641,7 @@ jobs:
 
 ## Mocking {data-menu-title="Mocking (i)"}
 
-> Fowler describes mocks as pre-programmed objects with expectations which form
+> Fowler describes mocks as pre-programmed objects with expectations that form
 > a specification of the calls they are expected to receive. In other words,
 > mocks are a replacement object for the dependency that has certain
 > expectations that are placed on it; those expectations might be things such as
