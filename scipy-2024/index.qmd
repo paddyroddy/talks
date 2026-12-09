@@ -21,12 +21,16 @@ title: SciPy 2024
 
 Reasons you might have heard of it:
 
+<!-- vale write-good.Adverbs = NO -->
+
 - Tacoma Narrows Bridge Collapse
 - Toyota Tacoma
 - 10 Things I Hate About You
 - Sea-Tac Airport
 - Mount Rainier
 - Dale Chihuly
+
+<!-- vale write-good.Adverbs = YES -->
 
 :::
 
