@@ -247,7 +247,7 @@ def test_out_of_stock_items_cannot_be_ordered(order_service):
 - Can be as simple as loading a web page.
 - Expensive to perform.
 - Hard to support when automated.
-- Need a few.
+- A few are enough.
 
 ## End-to-End Tests {data-menu-title="End-to-End Tests (ii)"}
 
