@@ -5,15 +5,14 @@ on:
   issues:
     types:
       - opened
-  pull_request_target: # zizmor: ignore[dangerous-triggers]
+  pull_request:
     types:
       - opened
 
 jobs:
   add-issue-to-project:
-    permissions:
-      issues: read
-      pull-requests: read
+    if: ${{ !github.event.pull_request.head.repo.fork }}
+    permissions: {}
     runs-on: ubuntu-slim
     steps:
       # yamllint disable-line rule:line-length
