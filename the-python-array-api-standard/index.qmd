@@ -315,7 +315,7 @@ test_radialwindow[numpy] (NOW)                              453.7619 (>1000.0)  
   backends.
 - Recommended to consult the standard and use `xp`/`.__array_namespace__()` for
   new code.
-- The framework is still new so few libraries have full support: `NumPy`, `JAX`,
+- The framework is still new so few libraries have full support: `NumPy`, JAX,
   `CuPy`.
 - Not all aspects of array backends are supported, e.g. random number
   generation, typing, …
