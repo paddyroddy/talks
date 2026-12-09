@@ -70,8 +70,6 @@ depiction of the test driven development cycle."}
 
 ## Coverage {data-menu-title="Coverage (ii)" footer=false}
 
-<!-- vale RedHat.TermsSuggestions = NO -->
-
 Types of coverage:
 
 - Statement: checks if every line of code has run at least once.
@@ -81,8 +79,6 @@ Types of coverage:
 - Condition: verifies each condition in your code evaluates both to true and
   false at least once.
 - Path: tries to cover every possible route through your application.
-
-<!-- vale RedHat.TermsSuggestions = YES -->
 
 ## Coverage {data-menu-title="Coverage (iii)"}
 

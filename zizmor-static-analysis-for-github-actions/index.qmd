@@ -364,14 +364,10 @@ on:
 
 Triggers determine much more than when the workflow runs, including:
 
-<!-- vale RedHat.TermsSuggestions = NO -->
-
 - which repository context is used;
 - which workflow definition is loaded;
 - what token permissions are available;
 - whether the triggering party can influence inputs or checked-out code.
-
-<!-- vale RedHat.TermsSuggestions = YES -->
 
 ## Rule: `dangerous-triggers`
 

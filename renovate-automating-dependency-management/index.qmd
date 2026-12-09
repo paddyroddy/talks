@@ -37,8 +37,6 @@ title: "Renovate: Automating Dependency Management"
 
 {{< include /quarto-making-talks/_slides/lists.qmd >}}
 
-<!-- vale RedHat.TermsSuggestions = NO -->
-
 ## Why Use Renovate? {data-menu-title="Why Use Renovate? (ii)"}
 
 - Supports monorepo architectures with workspaces with no extra configuration
@@ -56,8 +54,6 @@ title: "Renovate: Automating Dependency Management"
   exceptions
 - Open source (installable via npm/Yarn or Docker Hub) so can be self-hosted or
   used via the Mend Renovate App
-
-<!-- vale RedHat.TermsSuggestions = YES -->
 
 ## Open Source Projects
 

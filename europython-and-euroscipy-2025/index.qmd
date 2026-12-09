@@ -166,8 +166,6 @@ height=550}
 
 :::
 
-<!-- vale RedHat.TermsSuggestions = NO -->
-
 ## Summary - Prague
 
 - Been once before to watch Cyclo-cross World Championships.
@@ -177,8 +175,6 @@ height=550}
 - Plenty to do if not at a conference.
 - Nice to wonder around at night.
 - Good food scene (in particular dumplings/beer).
-
-<!-- vale RedHat.TermsSuggestions = YES -->
 
 ## Summary - EuroPython
 
