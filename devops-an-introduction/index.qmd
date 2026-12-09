@@ -15,7 +15,7 @@ title: "DevOps: An Introduction"
 
 ## A New Subgroup
 
-- What skills are there currently in the group?
+- What skills are there in the group?
 - Monthly HPC Hour-like meeting?
 - `Area: DevOps` label in `research-software-opportunities`
 - Resume (again) at TI
@@ -106,8 +106,9 @@ title: "DevOps: An Introduction"
 [Atlassian](https://www.atlassian.com/devops):
 
 > Git is a free and open source version control system. It offers support for
-> branching, merging, and rewriting repository history, which has led to many
-> innovative and powerful workflows and tools for the development build process.
+> branching, merging, and rewriting repository history, which has led to
+> numerous innovative and powerful workflows and tools for the development build
+> process.
 
 :::
 
@@ -129,11 +130,11 @@ title: "DevOps: An Introduction"
 
 [Atlassian](https://www.atlassian.com/devops):
 
-> Continuous integration (CI) allows many developers to contribute to a single
-> shared repository. When code changes are merged, automated tests are run to
-> ensure correctness before integration. Merging and testing code often help
-> development teams gain reassurance in the quality and predictability of code
-> once deployed.
+> Continuous integration (CI) allows multiple developers to contribute to a
+> single shared repository. When code changes are merged, automated tests are
+> run to ensure correctness before integration. Merging and testing code often
+> help development teams gain reassurance in the quality and predictability of
+> code when deployed.
 
 :::
 
@@ -158,7 +159,7 @@ title: "DevOps: An Introduction"
 > Continuous deployment (CD) allows teams to release features often into
 > production in an automated fashion. Teams also have the option to deploy with
 > feature flags, delivering new code to users steadily and methodically rather
-> than all at once. This approach improves velocity, productivity, and
+> than all together. This approach improves velocity, productivity, and
 > sustainability of software development teams.
 
 :::
@@ -204,9 +205,9 @@ title: "DevOps: An Introduction"
 
 [Atlassian](https://www.atlassian.com/devops):
 
-> Quickly identify and resolve issues that impact product uptime, speed, and
-> functionality. Automatically inform your team of changes, high-risk actions,
-> or failures, so you can keep services on.
+> Identify and resolve issues that impact product uptime, speed, and
+> functionality without delay. Automatically inform your team of changes,
+> high-risk actions, or failures, so you can keep services on.
 
 :::
 
@@ -249,7 +250,7 @@ title: "DevOps: An Introduction"
 ## {data-menu-title="Summary"}
 
 - Portmanteau of "development" and "operations"
-- Many different definitions out there
+- Numerous different definitions out there
 - Everyone is doing some part of the DevOps lifecycle
 - New subgroup = new opportunities
 - Training opportunities out there

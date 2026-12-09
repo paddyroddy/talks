@@ -84,7 +84,7 @@ Me (Co-Investigator + Technical Staff) {{< fa arrow-turn-down >}}
 3. Implement and adapt parallel processing elements that utilise GPU
    capabilities.
 4. Optimise GLASS for modern GPU architectures.
-5. Enable differentiable simulations using JAX (in part or in full).
+5. Enable differentiable simulations by using JAX (in part or in full).
 6. Embed GLASS within N-body simulations running on GPU infrastructure for
    post-processing.
 
@@ -92,7 +92,7 @@ Me (Co-Investigator + Technical Staff) {{< fa arrow-turn-down >}}
 
 - Adopt the [Python Array API Standard](https://data-apis.org/array-api) to
   write hardware-agnostic code.
-- Core physics logic maps perfectly to the standard.
+- Core physics logic maps cleanly to the standard.
 - The remaining gaps:
   - Handling RNG seeds consistently across CPU/GPU backends.
   - Falling back to library-specific code for FFTs and so on.
@@ -1525,7 +1525,7 @@ class Generator:
 
 - Test on CuPy following
   [v14 release](https://github.com/cupy/cupy/releases/tag/v14.0.0).
-- Create scripts to benchmark on ARCHER2 using different array backends.
+- Create scripts to benchmark on ARCHER2 by using different array backends.
 - Contribute remaining required functions to
   [array-api-extra](https://pypi.org/project/array-api-extra)
   {{< fa brands python >}}.

@@ -52,7 +52,7 @@ jobs:
 
 ::: {.fragment .fade-in-then-semi-out}
 
-A GitHub Actions workflow is a security-sensitive executable program, not just
+A GitHub Actions workflow is a security-sensitive executable program, not mere
 configuration. A compromised step can have access to secrets, repository
 contents and a write-capable `GITHUB_TOKEN`.
 
@@ -60,7 +60,7 @@ contents and a write-capable `GITHUB_TOKEN`.
 
 ::: {.fragment}
 
-Teams carefully review hundreds of lines of Python, then approve a twenty-line
+Teams scrutinise hundreds of lines of Python, then approve a twenty-line
 workflow without much thought.
 
 :::
@@ -79,7 +79,7 @@ flowchart LR
 1. What <span style="color:green;">code</span> are we running?
 2. Who controls its <span style="color:green;">inputs</span>?
 3. What <span style="color:green;">authority</span> does it have?
-4. What <span style="color:green;">state</span> can it read, modify or publish?
+4. What <span style="color:green;">state</span> can it read, modify, or publish?
 
 ## Zizmor {footer=false}
 
@@ -87,7 +87,7 @@ flowchart LR
 
 [zizmor](https://github.com/zizmorcore/zizmor) {{< fa brands github >}}
 statically analyses the workflow definition to find dangerous relationships
-between these things, without needing to run the workflow.
+between these elements, without needing to run the workflow.
 
 :::
 
@@ -145,7 +145,7 @@ Later, the same unchanged reference might resolve to a new patch release.
 
 ::: {.fragment}
 
-- `v7` and `v7.0.1` currently resolve to the same commit.
+- `v7` and `v7.0.1` now resolve to the same commit.
 - `v7` is a moving compatibility tag.
 - A release-specific tag could be protected by an immutable release.
 - A full SHA identifies the exact Git object without relying on the publisher's
@@ -185,7 +185,7 @@ tag, commit SHA and assets.
 ::: {.fragment .fade-in-then-semi-out}
 
 Immutable releases protect what the publisher releases; SHA pinning records
-exactly what the consumer has reviewed and chosen to run.
+precisely what the consumer has reviewed and chosen to run.
 
 :::
 
@@ -280,8 +280,8 @@ permissions: write-all  # Introduces a broadly privileged GITHUB_TOKEN
 
 ::: {.fragment}
 
-Deny permissions by default at workflow level, then grant each job only what it
-needs.
+Deny permissions by default at workflow level, then grant each job solely what
+it needs.
 
 ```{.yaml}
 permissions: {}  # Disables default permissions
@@ -318,7 +318,7 @@ The following rules can help with this:
 ::: {.fragment .fade-in-then-semi-out}
 
 The expression is expanded while GitHub is constructing the temporary script. It
-is not equivalent to safely passing an ordinary string argument.
+is not equivalent to passing an ordinary string argument.
 
 ```{.yaml}
 run: echo "${{ github.event.pull_request.title }}"
@@ -364,8 +364,8 @@ on:
 
 Triggers determine much more than when the workflow runs, including:
 
-- which repository context is used;
-- which workflow definition is loaded;
+- what repository context is used;
+- what workflow definition is loaded;
 - what token permissions are available;
 - whether the triggering party can influence inputs or checked-out code.
 
@@ -388,7 +388,7 @@ Relevant rules:
 
 ::: {.fragment .fade-in-then-semi-out}
 
-Rather than simply doing this.
+Rather than doing this.
 
 ```{.yaml code-line-numbers="false"}
 - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -624,7 +624,7 @@ help[concurrency-limits]: insufficient job-level concurrency limits
 
 - Thanks to [David](https://github.com/dpshelio) for telling me about `zizmor`.
 - Thanks to [MIRSG](https://github.com/UCL-MIRSG) for letting me try it across
-  many repos, used in our
+  multiple repos, used in our
   [centralised `prek` hooks](https://github.com/UCL-MIRSG/.github/blob/ee53b1a497918d8f7c5cc4051c71b3e27ce15b7f/prek/mirsg-hooks.yaml#L152-L157).
 - Astral have a good
   [blog on open source security](https://astral.sh/blog/open-source-security-at-astral)

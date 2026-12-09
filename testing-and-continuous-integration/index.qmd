@@ -17,12 +17,12 @@ title: Testing and Continuous Integration
 
 > Software testing is a crucial activity in the software development life cycle
 > that aims to evaluate and improve the quality of software products. Thorough
-> testing is essential to ensure software systems function correctly, are
+> testing is essential to ensure software systems function as intended, are
 > secure, meet stakeholders' needs, and ultimately offer value to end users.
 
 ## Benefits of Testing
 
-- Risk mitigation: identify defects and failures early.
+- Risk mitigation: identify defects and failures sooner.
 - Confidence: results reproducible with well planned tests.
 - Compliance: ensure that software adheres to standards.
 - Code re-usability: other researchers can confirm that the code works before
@@ -72,12 +72,12 @@ depiction of the test driven development cycle."}
 
 Types of coverage:
 
-- Statement: checks if every line of code has run at least once.
+- Statement: checks if every line of code has run at least one time.
 - Branch: ensures both the "true" and "false" outcomes have been tested.
 - Function: measures whether all functions or methods were executed during
   testing.
 - Condition: verifies each condition in your code evaluates both to true and
-  false at least once.
+  false at least one time.
 - Path: tries to cover every possible route through your application.
 
 ## Coverage {data-menu-title="Coverage (iii)"}
@@ -93,7 +93,7 @@ coverage output from Coveralls for the glass-dev/glass repository."}
 - Close to the source of the application.
 - Tests individual methods/functions.
 - Cheap to automate.
-- Run quickly.
+- Run fast.
 
 ## Unit Tests {data-menu-title="Unit Tests (ii)"}
 
@@ -139,7 +139,7 @@ def test_divide_various_inputs(a, b, expected):
 - Verifies that different part of the application work well together.
 - e.g. test interaction with database/make sure microservices work together.
 - More expensive to run.
-- Many parts of the application need to be up and running.
+- Multiple parts of the application need to be up and running.
 
 ## Integration Tests {data-menu-title="Integration Tests (ii)"}
 
@@ -190,9 +190,9 @@ def test_update_user_email(user_repo):
 ## Functional Tests {data-menu-title="Functional Tests (i)"}
 
 - Focus on business requirements of application.
-- Only verify the output of an action.
+- Verify the output of an action.
 - In comparison to an integration test it would be a specific value from the
-  database rather than just the connection.
+  database rather than the connection.
 
 ## Functional Tests {data-menu-title="Functional Tests (ii)"}
 
@@ -247,7 +247,7 @@ def test_out_of_stock_items_cannot_be_ordered(order_service):
 - Can be as simple as loading a web page.
 - Expensive to perform.
 - Hard to support when automated.
-- Only need a few.
+- A few are enough.
 
 ## End-to-End Tests {data-menu-title="End-to-End Tests (ii)"}
 
@@ -641,12 +641,12 @@ jobs:
 
 ## Mocking {data-menu-title="Mocking (i)"}
 
-> Fowler describes mocks as pre-programmed objects with expectations which form
-> a specification of the calls they are expected to receive. In other words,
-> mocks are a replacement object for the dependency that has certain
-> expectations that are placed on it; those expectations might be things such as
-> validating a sub-method has been called a certain number of times or that
-> arguments are passed down in a certain way.
+> Fowler describes mocks as pre-programmed objects with expectations that form a
+> specification of the calls they are expected to receive. In other words, mocks
+> are a replacement object for the dependency that has certain expectations that
+> are placed on it. Those expectations might be checks such as validating a
+> sub-method has been called a certain number of times or that arguments are
+> passed down in a certain way.
 
 ## Mocking {data-menu-title="Mocking (ii)"}
 
@@ -664,7 +664,7 @@ def test_send_welcome_email():
     # Verify the email client was called correctly
     mock_email_client.send.assert_called_once_with(
         to="user@example.com",
-        subject="Welcome!",
+        subject="Welcome",
         body="Hello John, welcome to our service!",
     )
 ```
@@ -700,12 +700,12 @@ def test_email_service_retries_on_failure():
 ## Mutation Testing {data-menu-title="Mutation Testing (i)"}
 
 > Mutation testing is a way to be reasonably certain your code actually tests
-> the full behaviour of your code. Not just touches all lines such as a coverage
-> report will tell you, but actually tests all behaviour, and all weird edge
-> cases. It does this by changing the code in one place at a time, as subtly as
-> possible, and running the test suite. If the test suite _succeeds_ it counts
-> as a failure, because it could change the code and your tests are blissfully
-> unaware that anything is amiss.
+> the full behaviour of your code. Not merely touches all lines such as a
+> coverage report will tell you, but actually tests all behaviour, and all weird
+> edge cases. It does this by changing the code in one place at a time, as
+> subtly as possible, and running the test suite. If the test suite _succeeds_
+> it counts as a failure, because it could change the code and your tests are
+> blissfully unaware that anything is amiss.
 
 ## Mutation Testing {data-menu-title="Mutation Testing (ii)"}
 
@@ -776,8 +776,8 @@ def calculate_discount(price, is_member):
 
 - Always test your code.
 - Unit tests are easy to implement and cheap to run.
-- All examples in Python but can be easily ported.
-- Can experiment with TDD, maybe this is difficult in research software -
+- All examples in Python but can be ported.
+- Can experiment with TDD, perhaps this is difficult in research software -
   discuss?
 - GitHub Actions free for open source software.
 - Testing ever more important in an AI slop world.

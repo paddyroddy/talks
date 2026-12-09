@@ -104,7 +104,7 @@ centre."}
 - Wanted to contribute to a bigger project.
 - Worked on Apache Arrow on adding typing to the Python bindings.
 - Tried out [astral-sh/ty](https://github.com/astral-sh/ty).
-- Early prototype.
+- First prototype.
 
 :::
 
@@ -168,22 +168,22 @@ height=550}
 
 ## Summary - Prague
 
-- Been once before to watch Cyclo-cross World Championships.
-- Beautiful, especially all the pastel houses.
+- Been one time before to watch Cyclo-cross World Championships.
+- Beautiful, in particular all the pastel houses.
 - Pretty good for running.
 - Meant to be warm in summer 🥶.
 - Plenty to do if not at a conference.
 - Nice to wonder around at night.
-- Good food scene (especially dumplings/beer).
+- Good food scene (in particular dumplings/beer).
 
 ## Summary - EuroPython
 
 - Massive conference.
-- Many recurring attendees.
-- Many big cohorts in attendance - could be hard to meet people.
+- Numerous recurring attendees.
+- Several big cohorts in attendance - could be hard to meet people.
 - The community felt somewhat insular.
 - Talks in general of high quality.
-- Had to arrive early to attend some talks.
+- Had to arrive beforehand to attend some talks.
 - Sprints well attended.
 
 # EuroSciPy
@@ -217,8 +217,8 @@ m
 
 ::: {.r-stack}
 
-![](figures/warsaw01.jpg){.fragment fig-alt="Many tanks for Armed Forces Day."
-height=550}
+![](figures/warsaw01.jpg){.fragment fig-alt="Numerous tanks for Armed Forces
+Day." height=550}
 
 ![](figures/warsaw02.jpg){.fragment fig-alt="The one street in Warsaw that was
 not bombed." height=550}
@@ -311,7 +311,7 @@ height=550}
 
 - Submitted based on current project.
 - Coincidence that Array API was a conference theme.
-- First time using [Inkscape](https://inkscape.org).
+- First time trying [Inkscape](https://inkscape.org).
 - Stored on website as an SVG
   <https://paddyroddy.github.io/posters/euroscipy-2025/index.svg>.
 - Lots of discussion.
@@ -384,14 +384,14 @@ Mound." height=550}
 - Nice old town.
 - Touristy.
 - Massive forest, Las Wolski, with endless trails.
-- Easy train to Warsaw (maybe spend more 💰 than we did).
+- Easy train to Warsaw (perhaps spend more 💰 than we did).
 - Did not have time for Auschwitz.
 
 ## Summary - EuroSciPy
 
 - Small conference, big mismatch between website and actual numbers.
 - The tutorials were too short or too specific.
-- Only two parallel streams and often one was beginner.
+- Two parallel streams and often one was beginner.
 - Nice community.
 - Appreciated the sprint being on a weekday.
 
