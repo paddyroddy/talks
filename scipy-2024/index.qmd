@@ -303,15 +303,15 @@ m
 
 <!-- vale RedHat.RepeatedWords = NO -->
 <!-- vale Vale.Repetition = NO -->
-<!-- vale write-good.Illusions = NO -->
 <!-- vale proselint.LexicalIllusions = NO -->
+<!-- vale write-good.Illusions = NO -->
 
 ## Poo Poo Point
 
 <!-- vale RedHat.RepeatedWords = YES -->
 <!-- vale Vale.Repetition = YES -->
-<!-- vale write-good.Illusions = YES -->
 <!-- vale proselint.LexicalIllusions = YES -->
+<!-- vale write-good.Illusions = YES -->
 
 ::: {.r-hstack}
 
