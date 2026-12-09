@@ -119,6 +119,8 @@ Documentation:
 - [ ] Any additional setup required to use the package (authentication tokens
       and so on)
 
+<!-- vale RedHat.TermsSuggestions = NO -->
+
 ## Review Process {data-menu-title="Review Process (v)"}
 
 `README.md`:
@@ -129,6 +131,8 @@ Documentation:
   - [ ] Brief demonstration of package usage (as it makes sense - links to
         vignettes could also suffice here if package description is clear)
 - [ ] Link to your documentation website.
+
+<!-- vale RedHat.TermsSuggestions = YES -->
 
 ## Review Process {data-menu-title="Review Process (vi)"}
 

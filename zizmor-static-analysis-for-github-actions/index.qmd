@@ -364,9 +364,9 @@ on:
 
 Triggers determine much more than when the workflow runs, including:
 
-- which repository context is used;
-- which workflow definition is loaded;
-- what token permissions are available;
+- the repository context used;
+- the workflow definition loaded;
+- the token permissions available;
 - whether the triggering party can influence inputs or checked-out code.
 
 ## Rule: `dangerous-triggers`

@@ -237,7 +237,7 @@ m
 ::: {.cell}
 
 - **Title**: Slepian Wavelets for the Analysis of Incomplete Data on Manifolds.
-- How to deal with data which is missing over a region of a manifold?
+- How to deal with data that is missing over a region of a manifold?
 - Started on the sphere but generalised.
 - Cosmology (CMB) was the motivation.
 

@@ -330,7 +330,7 @@ jobs:
 ## {data-menu-title="Summary"}
 
 - Vale is a tool used during my PhD to enforce consistent writing styles.
-- Had used it for LaTeX (which has fewer built in tools), but in reality it is
+- Had used it for LaTeX (fewer built-in tools), but in reality it is
   designed for Markdown and so on.
 - Brings code-like linting to prose.
 - Extensive set of community written rules (some taken from big company style

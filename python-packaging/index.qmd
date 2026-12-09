@@ -320,10 +320,10 @@ dynamic = [
 
 - Optional dependencies can be installed by specifying the name in square
   brackets: `pip install example-project[gui]`.
-- A new feature exists
-  [dependency groups](https://packaging.python.org/en/latest/specifications/dependency-groups)
-  which is for optional dependencies that are only intended for development
-  (linters, testing, …).
+- A new feature,
+  [dependency groups](https://packaging.python.org/en/latest/specifications/dependency-groups),
+  is for optional dependencies intended solely for development (linters,
+  testing, …).
 - The minimum Python version to support is specified as:
 
   ```{.toml}
