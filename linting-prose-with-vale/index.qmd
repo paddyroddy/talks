@@ -48,7 +48,7 @@ correctness: making it fundamentally different from, for example,
 
 ::: {#first-column}
 
-Vale focuses on ensuring consistency across many authors (according to
+Vale focuses on ensuring consistency across multiple authors (according to
 customisable guidelines) rather than the general "correctness" of a single
 author's work.
 
@@ -119,7 +119,7 @@ default).
 
 ## Tech Stack {data-menu-title="Tech Stack? (i)"}
 
-Vale is a 100% open source, MIT-licensed project that consists of many parts:
+Vale is a 100% open source, MIT-licensed project that consists of numerous parts:
 
 | Name    | Tech |                                                                                    Info |
 | ------- | :--- | --------------------------------------------------------------------------------------: |
@@ -219,7 +219,7 @@ The following packages can be retrieved with `vale sync`:
 - `Microsoft`: An implementation of the Microsoft Writing Style Guide.
 - `proselint`: An implementation of the guidelines enforced by the proselint
   linter.
-- `Readability`: An implementations of many popular "readability" metrics.
+- `Readability`: An implementations of several popular "readability" metrics.
 - `write-good`: An implementation of the guidelines enforced by the write-good
   linter.
 

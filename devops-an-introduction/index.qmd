@@ -106,7 +106,7 @@ title: "DevOps: An Introduction"
 [Atlassian](https://www.atlassian.com/devops):
 
 > Git is a free and open source version control system. It offers support for
-> branching, merging, and rewriting repository history, which has led to many
+> branching, merging, and rewriting repository history, which has led to numerous
 > innovative and powerful workflows and tools for the development build process.
 
 :::
@@ -129,7 +129,7 @@ title: "DevOps: An Introduction"
 
 [Atlassian](https://www.atlassian.com/devops):
 
-> Continuous integration (CI) allows many developers to contribute to a single
+> Continuous integration (CI) allows multiple developers to contribute to a single
 > shared repository. When code changes are merged, automated tests are run to
 > ensure correctness before integration. Merging and testing code often help
 > development teams gain reassurance in the quality and predictability of code

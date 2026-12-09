@@ -31,7 +31,7 @@ Organisation-wide discussions, rather than project specific.
 
 > A project is an adaptable spreadsheet, task-board, and road map that
 > integrates with your issues and pull requests on GitHub to help you plan and
-> track your work effectively. You can create and customise many views by
+> track your work effectively. You can create and customise multiple views by
 > filtering, sorting, grouping your issues and pull requests, visualise work
 > with configurable charts, and add custom fields to track metadata specific to
 > your team. Rather than enforcing a specific method, a project provides
@@ -216,7 +216,7 @@ This can then be debugged at <https://developer.mend.io>.
 Metahooks
 [pre-commit/pre-commit#731](https://github.com/pre-commit/pre-commit/issues/731)?
 
-> Your usecase tends not to work in practice. In many ways, pre-commit was
+> Your usecase tends not to work in practice. In several ways, pre-commit was
 > designed as a reaction to centralised managed hooks. That said, there are some
 > features that enable this to work currently.
 >
@@ -429,7 +429,7 @@ repos:
 ## Composite Actions {data-menu-title="Composite Actions (i)"}
 
 > Composite actions allows one to collect a series of workflow job steps into a
-> single action that you can then run as a single job step in many workflows.
+> single action that you can then run as a single job step in multiple workflows.
 
 They can be placed anywhere, but why not cut down on the number of repositories
 and place them in the `.github` repositories?
