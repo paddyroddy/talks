@@ -15,7 +15,7 @@ title: "DevOps: An Introduction"
 
 ## A New Subgroup
 
-- What skills are there currently in the group?
+- What skills are there in the group?
 - Monthly HPC Hour-like meeting?
 - `Area: DevOps` label in `research-software-opportunities`
 - Resume (again) at TI
@@ -249,7 +249,7 @@ title: "DevOps: An Introduction"
 ## {data-menu-title="Summary"}
 
 - Portmanteau of "development" and "operations"
-- Many different definitions out there
+- Numerous different definitions out there
 - Everyone is doing some part of the DevOps lifecycle
 - New subgroup = new opportunities
 - Training opportunities out there

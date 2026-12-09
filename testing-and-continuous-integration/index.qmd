@@ -22,7 +22,7 @@ title: Testing and Continuous Integration
 
 ## Benefits of Testing
 
-- Risk mitigation: identify defects and failures early.
+- Risk mitigation: identify defects and failures sooner.
 - Confidence: results reproducible with well planned tests.
 - Compliance: ensure that software adheres to standards.
 - Code re-usability: other researchers can confirm that the code works before
@@ -70,6 +70,8 @@ depiction of the test driven development cycle."}
 
 ## Coverage {data-menu-title="Coverage (ii)" footer=false}
 
+<!-- vale RedHat.TermsSuggestions = NO -->
+
 Types of coverage:
 
 - Statement: checks if every line of code has run at least once.
@@ -79,6 +81,8 @@ Types of coverage:
 - Condition: verifies each condition in your code evaluates both to true and
   false at least once.
 - Path: tries to cover every possible route through your application.
+
+<!-- vale RedHat.TermsSuggestions = YES -->
 
 ## Coverage {data-menu-title="Coverage (iii)"}
 
@@ -93,7 +97,7 @@ coverage output from Coveralls for the glass-dev/glass repository."}
 - Close to the source of the application.
 - Tests individual methods/functions.
 - Cheap to automate.
-- Run quickly.
+- Run fast.
 
 ## Unit Tests {data-menu-title="Unit Tests (ii)"}
 
@@ -139,7 +143,7 @@ def test_divide_various_inputs(a, b, expected):
 - Verifies that different part of the application work well together.
 - e.g. test interaction with database/make sure microservices work together.
 - More expensive to run.
-- Many parts of the application need to be up and running.
+- Multiple parts of the application need to be up and running.
 
 ## Integration Tests {data-menu-title="Integration Tests (ii)"}
 
@@ -190,9 +194,9 @@ def test_update_user_email(user_repo):
 ## Functional Tests {data-menu-title="Functional Tests (i)"}
 
 - Focus on business requirements of application.
-- Only verify the output of an action.
+- Verify the output of an action.
 - In comparison to an integration test it would be a specific value from the
-  database rather than just the connection.
+  database rather than the connection.
 
 ## Functional Tests {data-menu-title="Functional Tests (ii)"}
 
@@ -247,7 +251,7 @@ def test_out_of_stock_items_cannot_be_ordered(order_service):
 - Can be as simple as loading a web page.
 - Expensive to perform.
 - Hard to support when automated.
-- Only need a few.
+- Need a few.
 
 ## End-to-End Tests {data-menu-title="End-to-End Tests (ii)"}
 
@@ -776,8 +780,8 @@ def calculate_discount(price, is_member):
 
 - Always test your code.
 - Unit tests are easy to implement and cheap to run.
-- All examples in Python but can be easily ported.
-- Can experiment with TDD, maybe this is difficult in research software -
+- All examples in Python but can be ported.
+- Can experiment with TDD, perhaps this is difficult in research software -
   discuss?
 - GitHub Actions free for open source software.
 - Testing ever more important in an AI slop world.

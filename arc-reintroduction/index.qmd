@@ -22,7 +22,7 @@ m.add_layer(Marker(location=paris))
 m
 ```
 
-## Early Years
+## Formative Years
 
 ::: {layout-ncol=2}
 

@@ -13,7 +13,7 @@ title: "GitHub Safe-Settings: Policy as Code"
 
 ::: {layout-ncol=2}
 
-- Repository settings can easily be changed in the UI.
+- Repository settings can be changed in the UI.
 - Depending on collaborators permissions, they can change them too.
 - Might turn something on/off and lose record.
 - How to enforce for all repositories?
@@ -50,6 +50,8 @@ organisation.
   app runs in a `dry-run` mode to evaluate and validate the changes. Checks pass
   or fail based on the `dry-run` results.
 
+<!-- vale write-good.Adverbs = NO -->
+
 ## {data-menu-title="Overview (ii)"}
 
 - In `safe-settings` the settings can have 2 types of targets:
@@ -57,6 +59,8 @@ organisation.
     settings are defined in `.github/settings.yaml`. Currently, only `rulesets`
     are supported as `org`-targeted settings.
   - `repo` - These settings are applied to repositories.
+
+<!-- vale write-good.Adverbs = YES -->
 
 ## {data-menu-title="Overview (iii)"}
 
@@ -151,6 +155,9 @@ overridevalidators:
       return true
 ```
 
+<!-- vale write-good.Adverbs = NO -->
+<!-- vale RedHat.SentenceLength = NO -->
+
 ## Performance {data-menu-title="Performance (i)"}
 
 When there are 1000s of repos to be managed -- and there is a global settings
@@ -179,6 +186,9 @@ implemented:
 - To ensure it handles updates to GitHub intelligently, it will compare the
   changes with the settings in GitHub, and will call the API only if there are
   `real` changes.
+
+<!-- vale write-good.Adverbs = YES -->
+<!-- vale RedHat.SentenceLength = YES -->
 
 ## The Settings Files
 
@@ -220,14 +230,14 @@ The following can be configured:
 
 :::
 
-## Things to Note
+## Points to Note
 
 - Label colour can also start with `#`, e.g. `color: '#F341B2'`. Make sure to
   wrap it with quotes.
 - Each top-level element under branch protection must be filled (for example:
   `required_pull_request_reviews`, `required_status_checks`, `enforce_admins`
   and `restrictions`). If you do not want to use one of them you must set it to
-  `null` (see comments in the example above). Otherwise, none of the settings
+  `null` (see comments in the previous example). Otherwise, none of the settings
   will be applied.
 - The precedence order is repository > suborg > org.
 
@@ -506,6 +516,8 @@ for my earlier talk on Renovate.
 - Disable webhook (assuming using GHA workflow).
 - Give the following permissions:
 
+<!-- vale write-good.Adverbs = NO -->
+
 ## Permissions {data-menu-title="Permissions (i)"}
 
 ### Repository
@@ -517,6 +529,8 @@ for my earlier talk on Renovate.
 |           | Commit statuses   | Pull requests |
 |           | Contents          | Variables     |
 |           | Custom properties |               |
+
+<!-- vale write-good.Adverbs = YES -->
 
 ## Permissions {data-menu-title="Permissions (i)"}
 
@@ -535,7 +549,7 @@ None
 
 ::: {layout-ncol=2}
 
-- `Where can this GitHub App be installed?` Only on this account.
+- `Where can this GitHub App be installed?` `Only on this account`.
 - Create GitHub app.
 - Generate a new client secret.
 - Generate a private key.
@@ -609,10 +623,10 @@ public: false
 - Can create and restrict what repositories are made.
 - Can relax in the knowledge that new repositories will have settings that you
   expect.
-- Quick even with many settings applied.
+- Quick even with numerous settings applied.
 - Actively developed.
 - Hosted on <https://github.com/github>.
-- Can deploy in many different ways.
+- Can deploy in numerous different ways.
 
 ## Demo {footer=false}
 

@@ -1,3 +1,5 @@
+<!-- vale write-good.Adverbs = NO -->
+
 Documentation:
 
 - [ ] **A statement of need** stating problems the software is designed to solve
@@ -6,3 +8,5 @@ Documentation:
       and any non-standard dependencies in README.
 - [ ] **Vignette(s)** demonstrating major functionality that runs successfully
       locally.
+
+<!-- vale write-good.Adverbs = YES -->

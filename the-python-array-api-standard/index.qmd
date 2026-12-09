@@ -16,7 +16,7 @@ title: The Python Array API Standard
   - Array "consuming" libraries (e.g. this work).
   - Downstream libraries that work with arrays.
 - Anyone with an interest in benchmarking.
-- Cosmologists, maybe…
+- Cosmologists, perhaps…
 
 # GLASS: Generator for Large Scale Structure
 
@@ -92,7 +92,7 @@ Me (Co-Investigator + Technical Staff) {{< fa arrow-turn-down >}}
 3. Implement and adapt parallel processing elements that utilise GPU
    capabilities.
 4. Optimise GLASS for modern GPU architectures.
-5. Enable differentiable simulations using JAX (in part or in full).
+5. Enable differentiable simulations by using JAX (in part or in full).
 6. Embed GLASS within N-body simulations running on GPU infrastructure for
    post-processing.
 
@@ -138,8 +138,8 @@ def unit_vector_array_api(x: AnyArray) -> AnyArray:
 
 ::: {.fragment}
 
-Alternatively the helper function `array_api_compat.array_namespace(x)` can be
-used to compute the `xp`.
+Instead, the helper function `array_api_compat.array_namespace(x)` can be used
+to compute the `xp`.
 
 :::
 
@@ -289,7 +289,7 @@ test_radialwindow[numpy] (NOW)                              453.7619 (>1000.0)  
 
 - No support for random number generation {{< fa brands github >}}
   [data-apis/array-api#874](https://github.com/data-apis/array-api/discussions/874).
-- Typing is currently performed using unions of array typing awaiting
+- Typing is now performed using unions of array typing awaiting
   {{< fa brands github >}}
   [data-apis/array-api-typing](https://github.com/data-apis/array-api-typing).
 
@@ -315,8 +315,8 @@ test_radialwindow[numpy] (NOW)                              453.7619 (>1000.0)  
   backends.
 - Recommended to consult the standard and use `xp`/`.__array_namespace__()` for
   new code.
-- The framework is still new so only a few libraries have full support: `NumPy`,
-  `JAX`, `CuPy`.
+- The framework is still new so few libraries have full support: `NumPy`, `JAX`,
+  `CuPy`.
 - Not all aspects of array backends are supported, e.g. random number
   generation, typing, …
 - The standard comes with several packages to aid support: `array-api-compat`,

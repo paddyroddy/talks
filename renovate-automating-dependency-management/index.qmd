@@ -37,6 +37,9 @@ title: "Renovate: Automating Dependency Management"
 
 {{< include /quarto-making-talks/_slides/lists.qmd >}}
 
+<!-- vale write-good.Adverbs = NO -->
+<!-- vale RedHat.TermsSuggestions = NO -->
+
 ## Why Use Renovate? {data-menu-title="Why Use Renovate? (ii)"}
 
 - Supports monorepo architectures with workspaces with no extra configuration
@@ -54,6 +57,9 @@ title: "Renovate: Automating Dependency Management"
   exceptions
 - Open source (installable via npm/Yarn or Docker Hub) so can be self-hosted or
   used via the Mend Renovate App
+
+<!-- vale write-good.Adverbs = YES -->
+<!-- vale RedHat.TermsSuggestions = YES -->
 
 ## Open Source Projects
 
@@ -152,7 +158,7 @@ See in action: <https://developer.mend.io/github/paddyroddy/.github>
 ## Summary
 
 - Renovate is massively flexible
-- Maintainers respond incredibly quickly
+- Maintainers respond incredibly fast
 - Renovate is widely used
 - If you think it can be automated, it probably can
 - Be careful with CI use in private projects (ask MIRSG 😉)

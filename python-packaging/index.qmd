@@ -23,7 +23,7 @@ title: Python Packaging
 
 - Allows one to add functionality within the package's code to any Python
   environment.
-- Packages can then simply be imported (`import numpy`).
+- Packages can then be imported (`import numpy`).
 - Installing a package into an environment enables re-use across projects.
 - Structuring code as a package is the first step.
 
@@ -40,7 +40,7 @@ title: Python Packaging
 ## Why Create a Python Package {data-menu-title="Why Create a Python Package (ii)"}
 
 - Share your code:
-  - Can be installed on any machine using a single command (`pip`/`conda`).
+  - Can be installed on any machine by using a single command (`pip`/`conda`).
 - Organise your code:
   - Packages can help organise large code projects.
   - Smaller, more manageable components.
@@ -320,9 +320,9 @@ dynamic = [
 
 - Optional dependencies can be installed by specifying the name in square
   brackets: `pip install example-project[gui]`.
-- A new feature,
-  [dependency groups](https://packaging.python.org/en/latest/specifications/dependency-groups),
-  is for optional dependencies intended solely for development (linters,
+- A new feature exists
+  [dependency groups](https://packaging.python.org/en/latest/specifications/dependency-groups)
+  that is for optional dependencies that are intended for development (linters,
   testing, …).
 - The minimum Python version to support is specified as:
 
@@ -626,8 +626,8 @@ overrides."tool.ruff.lint.isort.section-order".inline_arrays = false
    ```
 
    The `tar.gz` file is a source distribution whereas the `.whl file` is a built
-   distribution. Newer `pip` will install the built distribution and only use
-   the source as a fallback.
+   distribution. Newer `pip` will install the built distribution and use the
+   source as a fallback.
 
 3. Create an account on [TestPyPI](https://test.pypi.org/account/register/).
 4. Set up API token and so on.
@@ -694,7 +694,7 @@ look. People will often do these steps through GitHub Actions.
 - How to make a `pyproject.toml` and the three different sections:
   `[build-system]`, `[project]` and `[tool]`.
 - How to upload your package to TestPyPI and PyPI.
-- Some resources including a tutorial to make your own package using the ARC
+- Some resources including a tutorial to make your own package by using the ARC
   cookiecutter.
 
 {{< include /_includes/qr-code.qmd >}}

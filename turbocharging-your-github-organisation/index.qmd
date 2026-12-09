@@ -70,7 +70,7 @@ repository, e.g.
 ## .github-private
 
 The `/profile/README.md` will appear on the GitHub organisation's member
-profile, visible only to organisation members.
+profile, visible solely to organisation members.
 
 ![](figures/private-readme.png)
 
@@ -510,7 +510,7 @@ All installed apps can be seen in the organisation's settings.
 
 ## GitHub Apps {data-menu-title="GitHub Apps (ii)"}
 
-It is possible to also create your own apps accessible either publicly or just
+It is possible to also create your own apps accessible either publicly or solely
 for the internal organisation. The `UCL-MIRSG/.github/actions/add-to-project`
 use the `MIRSG Project Automation Helper` app to avoid attributing project board
 movements to an individual user.
