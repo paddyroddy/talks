@@ -65,8 +65,8 @@ author's work.
 ::: {#first-column}
 
 One of Vale's most important features is its ability to support external styles
-through its extension system, which solely requires some familiarity with the YAML
-file format (and, optionally, regular expressions).
+through its extension system, which solely requires some familiarity with the
+YAML file format (and, optionally, regular expressions).
 
 :::
 
@@ -107,9 +107,9 @@ swap:
 ::: {#first-column}
 
 This level of understanding gives you fine-grained control over the linting
-process. This includes the ability to limit rules to certain sections (e.g. solely
-headings) or ignore sections entirely (block and inline code are ignored by
-default).
+process. This includes the ability to limit rules to certain sections (e.g.
+solely headings) or ignore sections entirely (block and inline code are ignored
+by default).
 
 :::
 
@@ -119,7 +119,8 @@ default).
 
 ## Tech Stack {data-menu-title="Tech Stack? (i)"}
 
-Vale is a 100% open source, MIT-licensed project that consists of numerous parts:
+Vale is a 100% open source, MIT-licensed project that consists of numerous
+parts:
 
 | Name    | Tech |                                                                                    Info |
 | ------- | :--- | --------------------------------------------------------------------------------------: |

@@ -54,8 +54,8 @@ organisation.
 
 - In `safe-settings` the settings can have 2 types of targets:
   - `org` - These settings are applied to the organisation. `Org`-targeted
-    settings are defined in `.github/settings.yaml`. Currently, solely `rulesets`
-    are supported as `org`-targeted settings.
+    settings are defined in `.github/settings.yaml`. Currently, solely
+    `rulesets` are supported as `org`-targeted settings.
   - `repo` - These settings are applied to repositories.
 
 ## {data-menu-title="Overview (iii)"}

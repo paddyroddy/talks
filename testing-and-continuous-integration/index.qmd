@@ -72,12 +72,12 @@ depiction of the test driven development cycle."}
 
 Types of coverage:
 
-- Statement: checks if every line of code has run at least once.
+- Statement: checks if every line of code has run at least one time.
 - Branch: ensures both the "true" and "false" outcomes have been tested.
 - Function: measures whether all functions or methods were executed during
   testing.
 - Condition: verifies each condition in your code evaluates both to true and
-  false at least once.
+  false at least one time.
 - Path: tries to cover every possible route through your application.
 
 ## Coverage {data-menu-title="Coverage (iii)"}
@@ -641,12 +641,12 @@ jobs:
 
 ## Mocking {data-menu-title="Mocking (i)"}
 
-> Fowler describes mocks as pre-programmed objects with expectations that form
-> a specification of the calls they are expected to receive. In other words,
-> mocks are a replacement object for the dependency that has certain
-> expectations that are placed on it; those expectations might be things such as
-> validating a sub-method has been called a certain number of times or that
-> arguments are passed down in a certain way.
+> Fowler describes mocks as pre-programmed objects with expectations that form a
+> specification of the calls they are expected to receive. In other words, mocks
+> are a replacement object for the dependency that has certain expectations that
+> are placed on it; those expectations might be things such as validating a
+> sub-method has been called a certain number of times or that arguments are
+> passed down in a certain way.
 
 ## Mocking {data-menu-title="Mocking (ii)"}
 
